@@ -14,19 +14,9 @@ interface Domain {
 export default function Home() {
   const domains: Domain[] = [
     {
-      domainName: "catordog",
-      domainLink: "catordog.ronitsingh.tech",
-      description: "A game to choose between cats and dogs"
-    },
-    {
-      domainName: "dir",
-      domainLink: "dir.ronitsingh.tech",
-      description: "A game to choose between cats and dogs"
-    },
-        {
-      domainName: "dir",
-      domainLink: "dir.ronitsingh.tech",
-      description: "A game to choose between cats and dogs"
+      domainName: "books",
+      domainLink: "books.ronitsingh.tech",
+      description: "A reading log, drawn as a bookcase: what I'm reading now, what I've finished, and what's next"
     },
   ];
 return (
